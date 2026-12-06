@@ -1,22 +1,50 @@
 # Disciplinas USP São Carlos
 
-Catálogo interativo de disciplinas da graduação da USP de São Carlos (ICMC, EESC, IFSC, IQSC, IAU), com busca por ementas, turmas, professores, horários e pré-requisitos.
+Catálogo acadêmico interativo para consulta de disciplinas da graduação da **USP de São Carlos** (ICMC, EESC, IFSC, IQSC e IAU), com busca por ementas, turmas, professores, horários e pré-requisitos.
+
+---
 
 ## Funcionalidades
 
-- **Catálogo web interativo** (`index.html`, `app.js`, `style.css`) com tema claro/escuro.
-- **Coleta e processamento de dados** (`scraper.py`, `generate_report.py`) para extrair e validar disciplinas e grades horárias.
-- **Relatórios** de disciplinas ofertadas e validação de cursos (`valid_courses_report.json`).
+- **Catálogo Web Interativo** (`index.html`, `app.js`, `style.css`) — Interface responsiva com suporte a tema claro e escuro.
+- **Busca e Filtros** — Pesquisa por código, nome, ementa, docente, instituto, horários e pré-requisitos.
+- **Coleta Automatizada** (`scraper.py`) — Extração e atualização da base de disciplinas (`data/disciplines.json`).
+- **Validação e Relatórios** (`generate_report.py`) — Geração de relatórios de integridade e oferta de cursos (`valid_courses_report.json`, `offered_math_stats.txt`).
 
-## Como usar
+---
 
-1. Para visualizar o catálogo localmente, sirva a pasta via HTTP:
-   ```bash
-   python -m http.server 8000
-   ```
-   e acesse `http://localhost:8000`.
-2. Para atualizar os dados ou gerar relatórios:
-   ```bash
-   python scraper.py
-   python generate_report.py
-   ```
+## Estrutura do Projeto
+
+```text
+disciplinas-usp-sanca/
+├── index.html                  # Interface principal do catálogo
+├── app.js                      # Lógica de busca, filtros e renderização
+├── style.css                   # Estilização e temas claro/escuro
+├── scraper.py                  # Coletor de dados das disciplinas
+├── generate_report.py          # Gerador de relatórios e validação
+├── valid_courses_report.json   # Relatório de validação dos cursos
+├── offered_math_stats.txt      # Estatísticas de disciplinas ofertadas
+└── data/
+    └── disciplines.json        # Base estruturada de disciplinas
+```
+
+---
+
+## Como Executar
+
+### Visualizar o Catálogo Web
+
+Sirva a pasta localmente via HTTP (necessário para carregamento correto dos arquivos JSON):
+
+```bash
+python -m http.server 8000
+```
+
+Acesse `http://localhost:8000` no navegador.
+
+### Atualizar Dados e Relatórios
+
+```bash
+python scraper.py
+python generate_report.py
+```
