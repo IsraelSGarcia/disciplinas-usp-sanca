@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo interativo de todas as disciplinas da USP de São Carlos. Pesquise ementas, turmas, professores, horários e pré-requisitos em uma interface premium.">
+    <title>Disciplinas USP São Carlos | Catálogo Acadêmico</title>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo-section">
+            <h1>Catálogo USP São Carlos</h1>
+            <span>Graduação</span>
+        </div>
+        <div class="header-actions">
+            <!-- Theme Toggle Button -->
+            <button class="theme-toggle" id="themeToggleBtn" aria-label="Alternar tema escuro/claro">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-sun">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- App Container -->
+    <div class="app-container">
+        
+        <!-- Sidebar Filters -->
+        <aside class="sidebar">
+            
+            <!-- Search Query -->
+            <div class="filter-group">
+                <label class="group-title" for="searchInput">Busca Rápida</label>
+                <div class="search-wrapper">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Sigla, nome, ementa, docente...">
+                </div>
+            </div>
+
+            <!-- Unit Filter -->
+            <div class="filter-group">
+                <label class="group-title">Unidade de Ensino</label>
+                <div class="options-list" id="unitFilterList">
+                    <label class="checkbox-label"><input type="checkbox" value="EESC" checked> EESC (Engenharia)</label>
+                    <label class="checkbox-label"><input type="checkbox" value="ICMC" checked> ICMC (Mat/Comp)</label>
+                    <label class="checkbox-label"><input type="checkbox" value="IFSC" checked> IFSC (Física)</label>
+                    <label class="checkbox-label"><input type="checkbox" value="IQSC" checked> IQSC (Química)</label>
+                    <label class="checkbox-label"><input type="checkbox" value="IAU" checked> IAU (Arq/Urb)</label>
+                    <label class="checkbox-label"><input type="checkbox" value="Exatas" checked> Exatas (Interunidades)</label>
+                    <label class="checkbox-label"><input type="checkbox" value="EESC-ICMC" checked> EESC-ICMC (Eng. Comp)</label>
+                    <label class="checkbox-label"><input type="checkbox" value="Semipresencial" checked> Semipresencial</label>
+                    <label class="checkbox-label"><input type="checkbox" value="PRG" checked> PRG (Intercampi)</label>
+                </div>
+            </div>
+
+            <!-- Modality Filter -->
+            <div class="filter-group">
+                <label class="group-title">Modalidade</label>
+                <div class="btn-group" id="modalityBtnGroup">
+                    <button class="filter-btn active" data-value="all">Todas</button>
+                    <button class="filter-btn" data-value="online">On-line / Semi</button>
+                </div>
+            </div>
+
+            <!-- Day of Week Filter -->
+            <div class="filter-group">
+                <label class="group-title">Dias da Semana (Turmas)</label>
+                <div class="options-list" id="dayFilterList">
+                    <label class="checkbox-label"><input type="checkbox" value="seg"> Segunda-feira</label>
+                    <label class="checkbox-label"><input type="checkbox" value="ter"> Terça-feira</label>
+                    <label class="checkbox-label"><input type="checkbox" value="qua"> Quarta-feira</label>
+                    <label class="checkbox-label"><input type="checkbox" value="qui"> Quinta-feira</label>
+                    <label class="checkbox-label"><input type="checkbox" value="sex"> Sexta-feira</label>
+                    <label class="checkbox-label"><input type="checkbox" value="sáb"> Sábado</label>
+                </div>
+            </div>
+
+            <!-- Shift / Period Filter -->
+            <div class="filter-group">
+                <label class="group-title">Período / Turno</label>
+                <div class="btn-group three-cols" id="shiftBtnGroup">
+                    <button class="filter-btn active" data-value="all">Todos</button>
+                    <button class="filter-btn" data-value="diurno">Diurno</button>
+                    <button class="filter-btn" data-value="noturno">Noturno</button>
+                </div>
+            </div>
+
+            <!-- Credits Range Filter -->
+            <div class="filter-group">
+                <label class="group-title" for="creditsInput">Créditos Mínimos (Aula)</label>
+                <div class="btn-group three-cols" id="creditsBtnGroup">
+                    <button class="filter-btn active" data-value="0">Qualquer</button>
+                    <button class="filter-btn" data-value="2">>= 2</button>
+                    <button class="filter-btn" data-value="4">>= 4</button>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            
+            <!-- Quick Stats Dashboard -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-val" id="statTotalDisciplines">0</span>
+                    <span class="stat-label">Disciplinas</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-val" id="statActiveOfferings">0</span>
+                    <span class="stat-label">Com Oferecimento</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-val" id="statOnlineCount">0</span>
+                    <span class="stat-label">On-line / Semipresencial</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-val" id="statAvgCredits">0.0</span>
+                    <span class="stat-label">Créditos Médios</span>
+                </div>
+            </section>
+
+            <!-- Catalog Content Header -->
+            <div class="catalog-header">
+                <div class="results-info" id="resultsCount">Carregando dados...</div>
+                <div class="sort-wrapper">
+                    <select id="sortSelect" class="sort-select">
+                        <option value="sigla-asc">Sigla (A-Z)</option>
+                        <option value="sigla-desc">Sigla (Z-A)</option>
+                        <option value="nome-asc">Nome (A-Z)</option>
+                        <option value="creditos-desc">Mais Créditos</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Catalog Grid -->
+            <section class="catalog-grid" id="catalogGrid">
+                <!-- Cards loaded dynamically via JavaScript -->
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Modal Details Window -->
+    <div class="modal-overlay" id="disciplineModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title-section">
+                    <span class="card-code" id="modalCode">SMA0383</span>
+                    <h2 id="modalName">Abordagens e Tendências Educacionais</h2>
+                    <span class="english-name" id="modalNameEng">Educational approaches and trends</span>
+                </div>
+                <button class="close-btn" id="modalCloseBtn" aria-label="Fechar">&times;</button>
+            </div>
+            
+            <!-- Tabs Menu -->
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="tab-geral">Geral</button>
+                <button class="tab-btn" data-tab="tab-avaliacao">Avaliação</button>
+                <button class="tab-btn" data-tab="tab-bibliografia">Bibliografia</button>
+                <button class="tab-btn" data-tab="tab-docentes">Responsáveis</button>
+                <button class="tab-btn" data-tab="tab-oferecimento">Oferecimento (Turmas)</button>
+                <button class="tab-btn" data-tab="tab-requisitos">Pré-requisitos</button>
+            </div>
+            
+            <!-- Modal Body Area -->
+            <div class="modal-body">
+                
+                <!-- Tab: Geral -->
+                <div class="tab-content active" id="tab-geral">
+                    <div class="details-grid">
+                        <div class="info-block">
+                            <h3>Unidade</h3>
+                            <p id="modalUnit">Instituto de Ciências Matemáticas e de Computação</p>
+                        </div>
+                        <div class="info-block">
+                            <h3>Departamento</h3>
+                            <p id="modalDept">Matemática</p>
+                        </div>
+                        <div class="info-block">
+                            <h3>Créditos Aula / Trabalho</h3>
+                            <p id="modalCredits">2 / 2 (Total: 90h)</p>
+                        </div>
+                        <div class="info-block">
+                            <h3>Tipo</h3>
+                            <p id="modalType">Semestral</p>
+                        </div>
+                    </div>
+                    <div class="info-block">
+                        <h3>Objetivos</h3>
+                        <p id="modalObjectives">Levar o aluno a compreender...</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Ementa</h3>
+                        <p id="modalSyllabus">As diversas abordagens...</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Conteúdo Programático</h3>
+                        <p id="modalProgram">Compreender diversas abordagens...</p>
+                    </div>
+                </div>
+
+                <!-- Tab: Avaliação -->
+                <div class="tab-content" id="tab-avaliacao">
+                    <div class="info-block">
+                        <h3>Método de Avaliação</h3>
+                        <p id="modalEvalMethod">Provas escritas...</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Critério de Avaliação</h3>
+                        <p id="modalEvalCriteria">Trabalhos...</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Norma de Recuperação</h3>
+                        <p id="modalEvalRecovery">Nota final...</p>
+                    </div>
+                </div>
+
+                <!-- Tab: Bibliografia -->
+                <div class="tab-content" id="tab-bibliografia">
+                    <div class="info-block">
+                        <h3>Bibliografia Recomendada</h3>
+                        <pre id="modalBibliography">FREIRE, P. Pedagogia da Autonomia...</pre>
+                    </div>
+                </div>
+
+                <!-- Tab: Docentes -->
+                <div class="tab-content" id="tab-docentes">
+                    <div class="info-block">
+                        <h3>Docente(s) Responsável(eis)</h3>
+                        <p id="modalInstructors">2944528 - Leandro Fiorini Aurichi</p>
+                    </div>
+                </div>
+
+                <!-- Tab: Oferecimento -->
+                <div class="tab-content" id="tab-oferecimento">
+                    <div class="info-block">
+                        <h3>Turmas Oferecidas neste Período</h3>
+                        <div id="modalOfferingsList">
+                            <!-- Turmas parsed output -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: Requisitos -->
+                <div class="tab-content" id="tab-requisitos">
+                    <div class="info-block">
+                        <h3>Exigências por Curso</h3>
+                        <div id="modalRequirementsList">
+                            <!-- Requirements parsed output -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript logic -->
+    <script src="data/disciplines.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

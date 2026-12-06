@@ -1,0 +1,651 @@
+
+SMA0180 - Matemática Discreta I | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 2
+    Turma N/A: Obs='BCC e BCDados'
+      qua 10:10-11:50 (Guilherme Lima Ferreira da Silva)
+      sex 10:10-11:50 (Guilherme Lima Ferreira da Silva)
+    Turma N/A: Obs='BCC.'
+      qua 16:20-18:00 (Guilherme Lima Ferreira da Silva)
+      sex 08:10-09:50 (Guilherme Lima Ferreira da Silva)
+
+SMA0192 - Introdução à Topologia Diferencial | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 8', 'requisitos': [{'codigo': 'SMA0171', 'nome': 'Topologia', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0175', 'nome': 'Geometria Diferencial', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMA'
+      ter 08:10-09:50 (Carlos Alberto Maquera Apaza)
+      qui 08:10-09:50 (Carlos Alberto Maquera Apaza)
+
+SMA0304 - Álgebra Linear | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 6
+    Turma N/A: Obs='Eng. Computação - Campus II.'
+      ter 16:20-18:00 (Marcia Cristina Anderson Braz Federson)
+      qui 08:10-09:50 (Marcia Cristina Anderson Braz Federson)
+    Turma N/A: Obs='Aeronáutica'
+      ter 10:10-12:00 (Marcia Cristina Anderson Braz Federson)
+      sex 10:10-12:00 (Marcia Cristina Anderson Braz Federson)
+    Turma N/A: Obs='EESC - Eng Elétrica - Ênf Eletrônica + Automação'
+      seg 14:20-16:00 (Pedro Tavares Paes Lopes)
+      qui 16:20-18:00 (Pedro Tavares Paes Lopes)
+    Turma N/A: Obs='EESC - Eng. Mecânica e Mecatrônica'
+      ter 10:10-12:00 (Pedro Tavares Paes Lopes)
+      sex 10:10-12:00 (Pedro Tavares Paes Lopes)
+    Turma N/A: Obs='IFSC
+Anfiteatro Prof. Horácio C. Panepucci'
+      seg 14:20-16:00 (Alex Freitas de Campos)
+      qua 14:20-16:00 (Alex Freitas de Campos)
+    Turma N/A: Obs='IFSC
+Anfiteatro Prof. Horácio C. Panepucci'
+      seg 16:20-18:00 (Alex Freitas de Campos)
+      qua 16:20-18:00 (Alex Freitas de Campos)
+
+SMA0306 - Álgebra II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0305', 'nome': 'Álgebra I', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMA'
+      seg 14:20-16:00 (Josnei Antonio Novacoski)
+      qua 14:20-16:00 (Josnei Antonio Novacoski)
+
+SMA0332 - Cálculo II | Cred: 6
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMA, LMA e BMACC'
+      seg 08:10-09:50 (Sergio Luis Zani)
+      qua 08:10-09:50 (Sergio Luis Zani)
+      sex 08:10-09:50 (Sergio Luis Zani)
+
+SMA0343 - Espaços Métricos | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0386', 'nome': 'Fundamentos de Matemática', 'tipo': 'Requisito'}]}, {'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0332', 'nome': 'Cálculo II', 'tipo': 'Requisito'}, {'codigo': 'SMA0356', 'nome': 'Cálculo IV', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0386', 'nome': 'Fundamentos de Matemática', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMACC/BMA'
+      ter 08:10-09:50 (Daniel Smania Brandão)
+      qui 08:10-09:50 (Daniel Smania Brandão)
+
+SMA0354 - Cálculo II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '18045 Engenharia Elétrica - Habilitação: Ênfase em Eletrônica (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '18050 Engenharia Elétrica - Habilitação: Ênfase em Sistemas de Energia e Automação (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '55041 Bacharelado em Ciências de Computação (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '75014 Química - Habilitação: Química - Núcleo Geral (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '76014 Física - Habilitação: Física - Núcleo Geral (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '76041 Bacharelado em Física Computacional (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '76061 Bacharelado em Ciências Físicas e Biomoleculares (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '76062 Bacharelado em Física Biomolecular (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '97001 Engenharia de Computação (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 10
+    Turma N/A: Obs='BCC / BCDados - Turma única'
+      seg 08:10-09:50 (Nivaldo de Góes Grulha Junior)
+      qua 08:10-09:50 (Nivaldo de Góes Grulha Junior)
+    Turma N/A: Obs='Aeronáutica/ EC Área 2'
+      seg 10:10-11:50 (Vinícius Colferai Corrêa Miranda)
+      qua 10:10-11:50 (Vinícius Colferai Corrêa Miranda)
+    Turma N/A: Obs='Ambiental + Materiais e Manufatura - Área 2'
+      seg 08:10-09:50 (Vinícius Colferai Corrêa Miranda)
+      qua 08:10-09:50 (Vinícius Colferai Corrêa Miranda)
+    Turma N/A: Obs='Civil'
+      seg 08:10-09:50 (Fernando Manfio)
+      qua 08:10-09:50 (Fernando Manfio)
+    Turma N/A: Obs='Eng. Produção,'
+      seg 10:10-11:50 (Walter Alberto de Siqueira Pedra)
+      qua 10:10-11:50 (Walter Alberto de Siqueira Pedra)
+    Turma N/A: Obs='Mecânica + Mecatrônica'
+      seg 10:10-11:50 (Nivaldo de Góes Grulha Junior)
+      qua 10:10-11:50 (Nivaldo de Góes Grulha Junior)
+    Turma N/A: Obs='Eletrônica e Automação.'
+      seg 10:10-11:50 (Fernando Manfio)
+      qua 10:10-11:50 (Fernando Manfio)
+    Turma N/A: Obs='IFSC.
+Anfiteatro Prof. Horácio C. Panepucci'
+      seg 08:10-09:50 (Lucas Roberto de Lima)
+      qua 08:10-09:50 (Lucas Roberto de Lima)
+    Turma N/A: Obs='IFSC.
+Anfiteatro Verde'
+      seg 10:10-11:50 (Lucas Roberto de Lima)
+      qua 10:10-11:50 (Lucas Roberto de Lima)
+    Turma N/A: Obs='IQSC'
+      ter 08:10-09:50 (Ederson Moreira dos Santos)
+      sex 08:10-09:50 (Ederson Moreira dos Santos)
+
+SMA0356 - Cálculo IV | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0355', 'nome': 'Cálculo III', 'tipo': 'Requisito fraco'}]}, {'curso': '76014 Física - Habilitação: Física - Núcleo Geral (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}, {'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito'}]}, {'curso': '76041 Bacharelado em Física Computacional (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}, {'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito'}]}, {'curso': '76061 Bacharelado em Ciências Físicas e Biomoleculares (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}, {'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito'}]}, {'curso': '76062 Bacharelado em Física Biomolecular (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito'}, {'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito'}]}]
+  Turmas count: 9
+    Turma N/A: Obs='LMA (obrigatória)'
+      ter 08:10-09:50 (Ana Claudia Nabarro)
+      qui 08:10-09:50 (Ana Claudia Nabarro)
+    Turma N/A: Obs='Engenharia Computação -  Campus II.'
+      ter 14:20-16:00 (Gabriel Cueva Candido Soares de Araujo)
+      qui 14:20-16:00 (Gabriel Cueva Candido Soares de Araujo)
+    Turma N/A: Obs='Engenharia Aeronáutica - Campus II'
+      ter 08:10-10:00 (Andre Luis dos Santos Duarte da Silva)
+      qui 08:10-10:00 (Andre Luis dos Santos Duarte da Silva)
+    Turma N/A: Obs='Ambiental'
+      seg 14:20-16:00 (Gabriel Cueva Candido Soares de Araujo)
+      qui 10:10-11:50 (Gabriel Cueva Candido Soares de Araujo)
+    Turma N/A: Obs='Engenharia Civil'
+      ter 10:10-11:50 (Gabriel Ponce)
+      sex 10:10-11:50 (Gabriel Ponce)
+    Turma N/A: Obs='Materiais e Manufatura - Campus II'
+      qua 14:20-16:00 (Roberta Godoi Wik Atique)
+      qui 16:20-18:00 (Roberta Godoi Wik Atique)
+    Turma N/A: Obs='Engenharia Mecânica.'
+      ter 08:10-10:00 (Willian Hans Goes Corrêa)
+      sex 10:10-12:00 (Willian Hans Goes Corrêa)
+    Turma N/A: Obs='Mecatrônica.'
+      seg 14:20-16:00 (Andre Luis dos Santos Duarte da Silva)
+      qui 14:20-16:00 (Andre Luis dos Santos Duarte da Silva)
+    Turma N/A: Obs='Produção'
+      ter 10:10-12:00 (Willian Hans Goes Corrêa)
+      sex 14:20-16:00 (Willian Hans Goes Corrêa)
+
+SMA0361 - Tópicos de Matemática I | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='Bach Matemática - será estudado o tópico "Teoria das Categorias".'
+      seg 16:20-18:00 (Igor Mencattini)
+      qua 16:20-18:00 (Igor Mencattini)
+
+SMA0362 - Tópicos de Matemática II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='Bach Matemática - Tópico estudado - Introdução ao Forcing - espelho com a Pós-Graduação.'
+      seg 16:20-18:00 (Gabriel Zanetti Nunes Fernandes)
+      ter 10:10-11:50 (Gabriel Zanetti Nunes Fernandes)
+
+SMA0364 - Tópicos de Matemática IV | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='BMA 
+Tópico estudado: Teoria de nós e aplicações. Espelhada com a Pós.'
+      qua 08:10-09:50 (Oziride Manzoli Neto)
+      sex 08:10-09:50 (Oziride Manzoli Neto)
+
+SMA0366 - Metodologia de Ensino de Matemática II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 8', 'requisitos': [{'codigo': 'SMA0371', 'nome': 'Estágio Supervisionado em Ensino de Matemática II', 'tipo': 'Indicação de Conjunto'}, {'codigo': 'SLC0614', 'nome': 'Didática', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Licenciatura em Matemática'
+      qui 08:10-09:50 (Renata Cristina Geromel Meneghetti)
+      10:10 11:50-Renata Cristina Geromel Meneghetti ()
+
+SMA0367 - Estágio Supervisionado em Ensino de Geometria e Desenho Geométrico | Cred: 2
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SLC0614', 'nome': 'Didática', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='LMA.
+Matrícula por requerimento.'
+      sex 10:10-11:50 (Denner Dias Barros)
+
+SMA0367 - Estágio Supervisionado em Ensino de Geometria e Desenho Geométrico | Cred: 2
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SLC0614', 'nome': 'Didática', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='LMA.
+Matrícula por requerimento.'
+      sex 10:10-11:50 (Denner Dias Barros)
+
+SMA0368 - História da Educação e das Orientações Curriculares de Matemática Brasileiras | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='Licenciatura em Matemática.'
+      qua 14:20-16:00 (Ana Carolina Faustino)
+      16:20 18:00-Ana Carolina Faustino ()
+
+SMA0368 - História da Educação e das Orientações Curriculares de Matemática Brasileiras | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='Licenciatura em Matemática.'
+      qua 14:20-16:00 (Ana Carolina Faustino)
+      16:20 18:00-Ana Carolina Faustino ()
+
+SMA0371 - Estágio Supervisionado em Ensino de Matemática II | Cred: 0
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 8', 'requisitos': [{'codigo': 'SMA0366', 'nome': 'Metodologia de Ensino de Matemática II', 'tipo': 'Indicação de Conjunto'}, {'codigo': 'SLC0614', 'nome': 'Didática', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='LMA
+Matrícula por requerimento.'
+      sab 08:10-09:50 ((R) Renata Cristina Geromel Meneghetti)
+      10:10 11:50-(R) Renata Cristina Geromel Meneghetti ()
+
+SMA0371 - Estágio Supervisionado em Ensino de Matemática II | Cred: 0
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 8', 'requisitos': [{'codigo': 'SMA0366', 'nome': 'Metodologia de Ensino de Matemática II', 'tipo': 'Indicação de Conjunto'}, {'codigo': 'SLC0614', 'nome': 'Didática', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='LMA
+Matrícula por requerimento.'
+      sab 08:10-09:50 ((R) Renata Cristina Geromel Meneghetti)
+      10:10 11:50-(R) Renata Cristina Geromel Meneghetti ()
+
+SMA0375 - Álgebra Linear | Cred: 6
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0300', 'nome': 'Geometria Analítica', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMA, LMA e BMACC'
+      seg 10:10-11:50 (Leandro Fiorini Aurichi)
+      qua 10:10-11:50 (Leandro Fiorini Aurichi)
+      sex 10:10-11:50 (Leandro Fiorini Aurichi)
+
+SMA0378 - Formas Diferenciais e Aplicações | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0171', 'nome': 'Topologia', 'tipo': 'Requisito'}, {'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMA'
+      seg 08:10-09:50 (Igor Mencattini)
+      qua 08:10-09:50 (Igor Mencattini)
+
+SMA0379 - Mecânica Quântica para Matemáticos | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0240', 'nome': 'Equações Diferenciais Ordinárias', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMA'
+      ter 14:20-16:00 (Walter Alberto de Siqueira Pedra)
+      qui 14:20-16:00 (Walter Alberto de Siqueira Pedra)
+
+SMA0389 - Introdução à Teoria da Medida e Probabilidades | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0380', 'nome': 'Análise', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMA
+obs: Alunos do BMA que devem SMA0143 - Teoria da Medida, devem cursar esta disciplina.'
+      qua 14:20-16:00 (Paulo Leandro Dattori da Silva)
+      sex 14:20-16:00 (Paulo Leandro Dattori da Silva)
+
+SMA0404 -  | Cred: 0
+  Unidade:  | Dept: 
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0350', 'nome': 'Ensino no contexto da educação especial e inclusiva', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='LMA'
+      seg 08:10-09:50 (Denner Dias Barros)
+
+SMA0405 -  | Cred: 0
+  Unidade:  | Dept: 
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='LMA'
+      qua 16:20-18:00 (Michela Tuchapesk da Silva)
+
+SMA0501 - Cálculo I | Cred: 6
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='Sistemas de Informação'
+      seg 19:00-20:40 (Sérgio Henrique Monari Soares)
+      ter 19:00-20:40 (Sérgio Henrique Monari Soares)
+      qui 21:00-22:40 (Sérgio Henrique Monari Soares)
+
+SMA0802 - Cálculo II | Cred: 6
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: [{'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0801', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0801', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BECD.'
+      seg 18:00-20:40 (Pedro Paulo de Magalhães Rios)
+      qua 18:00-20:40 (Pedro Paulo de Magalhães Rios)
+
+SMA0804 - Álgebra Linear para Estatística | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='BECD'
+      ter 21:00-22:40 (Éder Rítis Aragão Costa)
+      sex 19:00-20:40 (Éder Rítis Aragão Costa)
+
+SME0110 - Programação Matemática | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55041 Bacharelado em Ciências de Computação (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0104', 'nome': 'Cálculo Numérico', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 2
+    Turma N/A: Obs='Disciplina para o curso BCC.'
+      seg 08:10-09:50 (Marcos Mansano Furlan)
+      qua 10:10-11:50 (Marcos Mansano Furlan)
+    Turma N/A: Obs='Disciplina para o BCC.'
+      seg 10:10-11:50 (Marcos Mansano Furlan)
+      qua 08:10-09:50 (Marcos Mansano Furlan)
+
+SME0123 - Estatística | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55041 Bacharelado em Ciências de Computação (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 2
+    Turma N/A: Obs='Disciplina oferecida para o curso BCC.'
+      ter 14:20-16:00 (Cibele Maria Russo Novelli)
+      sex 08:10-09:50 (Cibele Maria Russo Novelli)
+    Turma N/A: Obs='Disciplina para o curso BCC.'
+      ter 16:20-18:00 (Thomas Kauê Dal'Maso Peron)
+      sex 10:10-11:50 (Thomas Kauê Dal'Maso Peron)
+
+SME0142 - Álgebra Linear e Aplicações | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: []
+  Turmas count: 2
+    Turma N/A: Obs='Disciplina oferecida para o curso BCC  e BCDados.'
+      ter 10:10-11:50 ((R) Luis Gustavo Nonato)
+      qui 10:10-11:50 ((R) Luis Gustavo Nonato)
+    Turma N/A: Obs='Disciplina para o curso BCC.'
+      ter 08:10-09:50 (Paulo Afonso Faria da Veiga)
+      qui 08:10-09:50 (Paulo Afonso Faria da Veiga)
+
+SME0206 - Fundamentos de Análise Numérica | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0230', 'nome': 'Introdução à Programação de Computadores', 'tipo': 'Requisito fraco'}, {'codigo': 'SME0240', 'nome': 'Equações Diferenciais Ordinárias', 'tipo': 'Requisito fraco'}]}, {'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0240', 'nome': 'Equações Diferenciais Ordinárias', 'tipo': 'Indicação de Conjunto'}, {'codigo': 'SME0230', 'nome': 'Introdução à Programação de Computadores', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0240', 'nome': 'Equações Diferenciais Ordinárias', 'tipo': 'Indicação de Conjunto'}, {'codigo': 'SME0230', 'nome': 'Introdução à Programação de Computadores', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0240', 'nome': 'Equações Diferenciais Ordinárias', 'tipo': 'Requisito fraco'}, {'codigo': 'SCC0230', 'nome': 'Inteligência Artificial', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BMACC.'
+      seg 14:20-16:00 (Maria Luísa Bambozzi de Oliveira)
+      qua 14:20-16:00 (Maria Luísa Bambozzi de Oliveira)
+
+SME0211 - Otimização Linear | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0142', 'nome': 'Álgebra Linear e Aplicações', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BMACC'
+      seg 16:20-18:00 ((R) Marina Andretta)
+      qua 16:20-18:00 ((R) Marina Andretta)
+
+SME0212 - Otimização Não Linear | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '18084 Engenharia de Produção (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}, {'codigo': 'SME0341', 'nome': 'Álgebra Linear e Equações Diferenciais', 'tipo': 'Requisito fraco'}, {'codigo': 'SCC0124', 'nome': 'Introdução à Programação para Engenharias', 'tipo': 'Requisito fraco'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0230', 'nome': 'Introdução à Programação de Computadores', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0332', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0804', 'nome': 'Álgebra Linear para Estatística', 'tipo': 'Requisito'}, {'codigo': 'SSC0800', 'nome': 'Introdução à Ciência de Computação I', 'tipo': 'Requisito'}, {'codigo': 'SMA0802', 'nome': 'Cálculo II', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0804', 'nome': 'Álgebra Linear para Estatística', 'tipo': 'Requisito'}, {'codigo': 'SMA0802', 'nome': 'Cálculo II', 'tipo': 'Requisito'}, {'codigo': 'SSC0800', 'nome': 'Introdução à Ciência de Computação I', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}, {'codigo': 'SCC0221', 'nome': 'Introdução à Ciência de Computação I', 'tipo': 'Requisito fraco'}, {'codigo': 'SME0142', 'nome': 'Álgebra Linear e Aplicações', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para BCDados, BMACC.'
+      qui 10:10-11:50 (Marina Andretta)
+      14:10 15:50-Marina Andretta ()
+
+SME0213 - Otimização Inteira | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '18084 Engenharia de Produção (integral) - Período ideal: 7', 'requisitos': [{'codigo': 'SEP0405', 'nome': 'Pesquisa Operacional I', 'tipo': 'Requisito fraco'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0211', 'nome': 'Otimização Linear', 'tipo': 'Requisito fraco'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0211', 'nome': 'Otimização Linear', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BMACC.'
+      seg 14:20-16:00 (Franklina Maria Bragion de Toledo)
+      16:20 18:00-Franklina Maria Bragion de Toledo ()
+
+SME0220 - Introdução à Teoria das Probabilidades | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para BCDados, BMACC, BMA, LMA.'
+      ter 16:20-18:00 (Daiane de Souza Santos)
+      qui 16:20-18:00 (Daiane de Souza Santos)
+
+SME0231 -  | Cred: 0
+  Unidade:  | Dept: 
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito'}, {'codigo': 'SME0230', 'nome': 'Introdução à Programação de Computadores', 'tipo': 'Requisito'}]}, {'curso': '55041 Bacharelado em Ciências de Computação (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0142', 'nome': 'Álgebra Linear e Aplicações', 'tipo': 'Requisito'}, {'codigo': 'SCC0202', 'nome': 'Algoritmos e Estruturas de Dados I', 'tipo': 'Requisito'}]}, {'curso': '55051 Bacharelado em Sistemas de Informação (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SCC0504', 'nome': 'Programação Orientada a Objetos', 'tipo': 'Requisito'}, {'codigo': 'SMA0505', 'nome': 'Matrizes, Vetores e Geometria Analítica', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito'}, {'codigo': 'SCC0223', 'nome': 'Estruturas de dados I', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0804', 'nome': 'Álgebra Linear para Estatística', 'tipo': 'Requisito'}, {'codigo': 'SME0827', 'nome': 'Estruturas de Dados', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0142', 'nome': 'Álgebra Linear e Aplicações', 'tipo': 'Requisito'}, {'codigo': 'SCC0223', 'nome': 'Estruturas de dados I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMACC'
+      ter 14:00-17:00 (Cynthia de Oliveira Lage Ferreira)
+
+SME0240 - Equações Diferenciais Ordinárias | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}]}, {'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito'}, {'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0375', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0301', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 3', 'requisitos': [{'codigo': 'SMA0801', 'nome': 'Cálculo I', 'tipo': 'Requisito'}, {'codigo': 'SMA0804', 'nome': 'Álgebra Linear para Estatística', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 3', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}, {'codigo': 'SME0142', 'nome': 'Álgebra Linear e Aplicações', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para BMACC, LMA, BMA.'
+      ter 14:20-16:00 (Eeltje Cornelis Nijholt)
+      qui 14:20-16:00 (Eeltje Cornelis Nijholt)
+
+SME0241 - Introdução à Modelagem Matemática | Cred: 2
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BMACC.'
+      ter 14:20-16:00 (Elias Salomão Helou Neto)
+
+SME0245 - Funções de Variável Complexa | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0332', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0380', 'nome': 'Análise', 'tipo': 'Requisito fraco'}]}, {'curso': '55030 Matemática - Habilitação: Licenciatura em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0332', 'nome': 'Cálculo II', 'tipo': 'Requisito'}, {'codigo': 'SMA0356', 'nome': 'Cálculo IV', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SMA0380', 'nome': 'Análise', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMACC, LMA, BMA'
+      qua 16:20-18:00 (Everaldo de Mello Bonotto)
+      sex 16:20-18:00 (Everaldo de Mello Bonotto)
+
+SME0251 - Mecânica dos Fluidos Computacional I | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0206', 'nome': 'Fundamentos de Análise Numérica', 'tipo': 'Requisito'}, {'codigo': 'SME0205', 'nome': 'Métodos do Cálculo Numérico I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMACC'
+      seg 14:20-16:00 (Fabrício Simeoni de Sousa)
+      16:20 18:00-Fabrício Simeoni de Sousa ()
+
+SME0254 - Método dos Elementos Finitos Aplicados à Mecânica dos Fluídos | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0205', 'nome': 'Métodos do Cálculo Numérico I', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BMACC'
+      qui 08:10-09:50 (Roberto Federico Ausas)
+      10:10 11:50-Roberto Federico Ausas ()
+
+SME0274 - Tópicos em Matemática Aplicada II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='BMACC.
+disciplina espelho com a pós.'
+      seg 14:20-16:00 (Eduardo Fontoura Costa)
+      16:20 18:00-Eduardo Fontoura Costa ()
+
+SME0284 - Estágio Supervisionado | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='BMACC (Matrícula por requerimento)'
+      qua 14:20-16:00 (José Alberto Cuminato)
+      16:20 18:00-José Alberto Cuminato ()
+
+SME0285 - Trabalho de Conclusão de Curso | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: []
+  Turmas count: 1
+    Turma N/A: Obs='BMACC (Matrícula por requerimento)'
+      ter 14:20-16:00 (José Alberto Cuminato)
+      16:20 18:00-José Alberto Cuminato ()
+
+SME0300 - Cálculo Numérico | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '18045 Engenharia Elétrica - Habilitação: Ênfase em Eletrônica (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0304', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}, {'codigo': 'SSC0600', 'nome': 'Introdução à Ciência de Computação I', 'tipo': 'Requisito fraco'}, {'codigo': 'SSC0601', 'nome': 'Laboratório de Introdução à Ciência de Computação I', 'tipo': 'Requisito fraco'}]}, {'curso': '18050 Engenharia Elétrica - Habilitação: Ênfase em Sistemas de Energia e Automação (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SCC0221', 'nome': 'Introdução à Ciência de Computação I', 'tipo': 'Requisito fraco'}, {'codigo': 'SCC0222', 'nome': 'Laboratório de Introdução à Ciência de Computação I', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0304', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '18063 Engenharia Mecânica (integral) - Período ideal: 3', 'requisitos': [{'codigo': 'SMA0304', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}, {'codigo': 'SSC0304', 'nome': 'Introdução à Programação para Engenharias', 'tipo': 'Requisito fraco'}]}, {'curso': '18070 Engenharia Aeronáutica (integral) - Período ideal: 3', 'requisitos': [{'codigo': 'SSC0304', 'nome': 'Introdução à Programação para Engenharias', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0304', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}]}, {'curso': '18084 Engenharia de Produção (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SCC0124', 'nome': 'Introdução à Programação para Engenharias', 'tipo': 'Requisito fraco'}, {'codigo': 'SME0341', 'nome': 'Álgebra Linear e Equações Diferenciais', 'tipo': 'Requisito fraco'}]}, {'curso': '18250 Engenharia Mecatrônica (integral) - Período ideal: 3', 'requisitos': [{'codigo': 'SSC0304', 'nome': 'Introdução à Programação para Engenharias', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0304', 'nome': 'Álgebra Linear', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 2
+    Turma N/A: Obs='Disciplina para Eng. Elétrica - Eletrônica.'
+      qua 10:10-11:50 (Geovane Augusto Haveroth)
+      qui 10:10-11:50 (Geovane Augusto Haveroth)
+    Turma N/A: Obs='Disciplina para Elétrica-Automação.'
+      ter 10:10-11:50 (Geovane Augusto Haveroth)
+      sex 08:10-09:50 (Geovane Augusto Haveroth)
+
+SME0306 - Métodos Numéricos e Computacionais II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '18023 Engenharia Civil (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SCC0124', 'nome': 'Introdução à Programação para Engenharias', 'tipo': 'Requisito fraco'}]}, {'curso': '18350 Engenharia de Materiais e Manufatura (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0305', 'nome': 'Métodos Numéricos e Computacionais I', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 2
+    Turma N/A: Obs='Disciplina para Materiais e Manufatura.'
+      qui 16:20-18:00 (Leandro Franco de Souza)
+      sex 10:10-11:50 (Leandro Franco de Souza)
+    Turma N/A: Obs='Civil'
+      seg 08:10-09:50 (Leandro Franco de Souza)
+      qua 10:10-11:50 (Leandro Franco de Souza)
+
+SME0320 - Estatística I | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '18023 Engenharia Civil (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '18030 Engenharia Ambiental (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '18045 Engenharia Elétrica - Habilitação: Ênfase em Eletrônica (integral) - Período ideal: 3', 'requisitos': [{'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}]}, {'curso': '18050 Engenharia Elétrica - Habilitação: Ênfase em Sistemas de Energia e Automação (integral) - Período ideal: 3', 'requisitos': [{'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}]}, {'curso': '18063 Engenharia Mecânica (integral) - Período ideal: 3', 'requisitos': [{'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}, {'codigo': 'SSC0304', 'nome': 'Introdução à Programação para Engenharias', 'tipo': 'Requisito fraco'}]}, {'curso': '18070 Engenharia Aeronáutica (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}]}, {'curso': '18084 Engenharia de Produção (integral) - Período ideal: 3', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}]}, {'curso': '18250 Engenharia Mecatrônica (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}, {'codigo': 'SMA0354', 'nome': 'Cálculo II', 'tipo': 'Requisito fraco'}, {'codigo': 'SSC0304', 'nome': 'Introdução à Programação para Engenharias', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 4
+    Turma N/A: Obs='Ambiental.'
+      qua 08:10-09:50 (Reiko Aoki)
+      sex 10:10-11:50 (Reiko Aoki)
+    Turma N/A: Obs='Aeronáutica.'
+      ter 16:20-18:00 (Miguel Vinicius Santini Frasson)
+      qua 16:20-18:00 (Miguel Vinicius Santini Frasson)
+    Turma N/A: Obs='Civil'
+      seg 16:20-18:00 (Adriano Kamimura Suzuki)
+      ter 14:20-16:00 (Adriano Kamimura Suzuki)
+    Turma N/A: Obs='Mecatrônica.'
+      seg 16:20-18:00 (Jorge Luis Bazán Guzmán)
+      qua 08:10-09:50 (Jorge Luis Bazán Guzmán)
+
+SME0332 - Fundamentos da Programação de Computadores | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: []
+  Turmas count: 2
+    Turma N/A: Obs='Física/ Ciências Físicas Biomoleculares.
+3ª - Anfiteatro Novo / 5ª - Anfiteatro Novo + Lab. Comp. 205 e 206'
+      ter 14:20-16:00 (Afonso Paiva Neto)
+      qui 14:20-16:00 (Afonso Paiva Neto)
+    Turma N/A: Obs='Física/Ciências Físicas Biomoleculares.
+ 3ª - Anfiteatro Novo / 5ª - Anfiteatro Novo + Lab. Comp. 205 e 206'
+      ter 16:20-18:00 (Afonso Paiva Neto)
+      qui 16:20-18:00 (Afonso Paiva Neto)
+
+SME0334 - Computação numérica e simulações para Engenharia Ambiental II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '18030 Engenharia Ambiental (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SMA0353', 'nome': 'Cálculo I', 'tipo': 'Requisito fraco'}, {'codigo': 'SME0341', 'nome': 'Álgebra Linear e Equações Diferenciais', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Ambiental'
+      qui 14:20-16:00 (Livia Souza Freire Grion)
+      sex 14:20-16:00 (Livia Souza Freire Grion)
+
+SME0341 - Álgebra Linear e Equações Diferenciais | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: []
+  Turmas count: 2
+    Turma N/A: Obs='Engenharia Civil'
+      ter 16:20-18:00 (Paulo Afonso Faria da Veiga)
+      qui 14:20-16:00 (Paulo Afonso Faria da Veiga)
+    Turma N/A: Obs='Engenharia de Produção'
+      ter 10:10-11:50 (Eeltje Cornelis Nijholt)
+      sex 10:10-11:50 (Eeltje Cornelis Nijholt)
+
+SME0510 - Introdução à Pesquisa Operacional | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55051 Bacharelado em Sistemas de Informação (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0500', 'nome': 'Cálculo Numérico', 'tipo': 'Requisito fraco'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0892', 'nome': 'Cálculo Numérico para Estatística', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0892', 'nome': 'Cálculo Numérico para Estatística', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BSI.'
+      seg 19:00-20:40 (Maristela Oliveira dos Santos)
+      qua 21:00-22:40 (Maristela Oliveira dos Santos)
+
+SME0800 - Probabilidade I | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0801', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 2', 'requisitos': [{'codigo': 'SMA0801', 'nome': 'Cálculo I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o curso BECD.'
+      ter 19:00-20:40 (Katiane Silva Conceição)
+      qui 21:00-22:40 (Katiane Silva Conceição)
+
+SME0805 - Processos Estocásticos | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0220', 'nome': 'Introdução à Teoria das Probabilidades', 'tipo': 'Requisito'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0800', 'nome': 'Probabilidade I', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0800', 'nome': 'Probabilidade I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BECD.'
+      ter 19:00-20:40 (Oilson Alberto Gonzatto Junior)
+      qui 21:00-22:40 (Oilson Alberto Gonzatto Junior)
+
+SME0808 - Séries Temporais e Aprendizado Dinâmico | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55041 Bacharelado em Ciências de Computação (integral) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0123', 'nome': 'Estatística', 'tipo': 'Requisito'}]}, {'curso': '55051 Bacharelado em Sistemas de Informação (noturno) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0520', 'nome': 'Introdução à Estatística', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '97001 Engenharia de Computação (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0620', 'nome': 'Estatística I', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina obrigatória para BECD, BCDados.'
+      ter 21:00-22:40 (Oilson Alberto Gonzatto Junior)
+      qui 19:00-20:40 (Oilson Alberto Gonzatto Junior)
+
+SME0809 - Inferência Bayesiana | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0801', 'nome': 'Probabilidade II', 'tipo': 'Requisito'}, {'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BECD,BCDados'
+      seg 19:00-20:40 (Adriano Kamimura Suzuki)
+      qua 21:00-22:40 (Adriano Kamimura Suzuki)
+
+SME0810 - Métodos Não Paramétricos | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para BECD.'
+      seg 21:00-22:40 (Jorge Luis Bazán Guzmán)
+      qua 19:00-20:40 (Jorge Luis Bazán Guzmán)
+
+SME0814 - Estágio Supervisionado em Estatística I | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BECD matrícula por requerimento'
+      sab 08:10-09:50 ((R) Mariana Cúri)
+      10:10 11:50-(R) Mariana Cúri ()
+
+SME0815 - Estágio Supervisionado em Estatística II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 9', 'requisitos': [{'codigo': 'SME0807', 'nome': 'Técnicas de Amostragem', 'tipo': 'Requisito'}, {'codigo': 'SME0808', 'nome': 'Séries Temporais e Aprendizado Dinâmico', 'tipo': 'Requisito'}, {'codigo': 'SME0810', 'nome': 'Métodos Não Paramétricos', 'tipo': 'Requisito'}, {'codigo': 'SME0811', 'nome': 'Análise de Dados Categorizados', 'tipo': 'Requisito'}, {'codigo': 'SME0816', 'nome': 'Planejamento de Experimentos I', 'tipo': 'Requisito'}, {'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}, {'codigo': 'SME0820', 'nome': 'Modelos de Regressão e Aprendizado Supervisionado I', 'tipo': 'Requisito'}, {'codigo': 'SME0822', 'nome': 'Análise Multivariada e Aprendizado Não Supervisionado', 'tipo': 'Requisito'}, {'codigo': 'SME0824', 'nome': 'Gestão da Qualidade', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BECD'
+      sab 08:10-09:50 ()
+
+SME0818 - Inferência Estatística | Cred: 6
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 3', 'requisitos': [{'codigo': 'SME0800', 'nome': 'Probabilidade I', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 3', 'requisitos': [{'codigo': 'SME0800', 'nome': 'Probabilidade I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BECD'
+      seg 18:00-20:40 (Katiane Silva Conceição)
+      qui 18:00-20:40 (Katiane Silva Conceição)
+
+SME0820 - Modelos de Regressão e Aprendizado Supervisionado I | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Indicação de Conjunto'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '97001 Engenharia de Computação (integral) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0620', 'nome': 'Estatística I', 'tipo': 'Indicação de Conjunto'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BECD, BCDados.'
+      ter 21:00-22:40 (Reiko Aoki)
+      sex 19:00-20:40 (Reiko Aoki)
+
+SME0822 - Análise Multivariada e Aprendizado Não Supervisionado | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55041 Bacharelado em Ciências de Computação (integral) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0123', 'nome': 'Estatística', 'tipo': 'Requisito'}]}, {'curso': '55051 Bacharelado em Sistemas de Informação (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0520', 'nome': 'Introdução à Estatística', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '97001 Engenharia de Computação (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0620', 'nome': 'Estatística I', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina obrigatória para os cursos BECD, BCDados.'
+      ter 19:00-20:40 (Mário de Castro Andrade Filho)
+      qui 21:00-22:40 (Mário de Castro Andrade Filho)
+
+SME0823 - Modelos de Regressão e Aprendizado  Supervisionado II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55030 Matemática - Habilitação: Bacharelado em Matemática (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55041 Bacharelado em Ciências de Computação (integral) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0123', 'nome': 'Estatística', 'tipo': 'Requisito'}]}, {'curso': '55051 Bacharelado em Sistemas de Informação (noturno) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0520', 'nome': 'Introdução à Estatística', 'tipo': 'Requisito'}]}, {'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55090 Bacharelado em Ciência de Dados (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '97001 Engenharia de Computação (integral) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0620', 'nome': 'Estatística I', 'tipo': 'Requisito fraco'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Obrigatória para BECD'
+      seg 19:00-20:40 (Vicente Garibay Cancho)
+      qua 21:00-22:40 (Vicente Garibay Cancho)
+
+SME0824 - Gestão da Qualidade | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55060 Bacharelado em Matemática Aplicada e Computação Científica (integral) - Período ideal: 7', 'requisitos': [{'codigo': 'SME0221', 'nome': 'Introdução à Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 5', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}, {'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BECD.'
+      qui 19:00-20:40 (Daiane de Souza Santos)
+      sex 21:00-22:40 (Daiane de Souza Santos)
+
+SME0828 - Introdução à Ciência de Dados | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 4', 'requisitos': [{'codigo': 'SME0827', 'nome': 'Estruturas de Dados', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='Disciplina para o BECD.'
+      seg 21:00-22:40 (Francisco Aparecido Rodrigues)
+      qua 19:00-20:40 (Francisco Aparecido Rodrigues)
+
+SME0873 - Econometria | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 7', 'requisitos': [{'codigo': 'SME0808', 'nome': 'Séries Temporais e Aprendizado Dinâmico', 'tipo': 'Requisito'}, {'codigo': 'SME0820', 'nome': 'Modelos de Regressão e Aprendizado Supervisionado I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BECD -'
+      ter 17:00-18:40 (Ricardo Sandes Ehlers)
+      qui 17:00-18:40 (Ricardo Sandes Ehlers)
+
+SME0879 - Mineração de dados representados por grafos | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 6', 'requisitos': [{'codigo': 'SME0800', 'nome': 'Probabilidade I', 'tipo': 'Requisito'}, {'codigo': 'SSC0800', 'nome': 'Introdução à Ciência de Computação I', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BECD'
+      seg 17:00-18:40 (Francisco Aparecido Rodrigues)
+      qua 17:00-18:40 (Francisco Aparecido Rodrigues)
+
+SME0880 - Projeto de Graduação em Estatística I | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55071 Bacharelado em Estatística e Ciência de Dados (noturno) - Período ideal: 8', 'requisitos': [{'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BECD (NO REQUERIMENTO)'
+      sab 08:10-09:50 ()
+
+SME0881 - Projeto de Graduação em Estatística II | Cred: 4
+  Unidade: Instituto de Ciências Matemáticas e de Computação | Dept: Matemática Aplicada e Estatística
+  Reqs: [{'curso': '55070 Bacharelado em Estatística (noturno) - Período ideal: 9', 'requisitos': [{'codigo': 'SME0807', 'nome': 'Técnicas de Amostragem', 'tipo': 'Requisito'}, {'codigo': 'SME0808', 'nome': 'Séries Temporais e Aprendizado Dinâmico', 'tipo': 'Requisito'}, {'codigo': 'SME0810', 'nome': 'Métodos Não Paramétricos', 'tipo': 'Requisito'}, {'codigo': 'SME0811', 'nome': 'Análise de Dados Categorizados', 'tipo': 'Requisito'}, {'codigo': 'SME0816', 'nome': 'Planejamento de Experimentos I', 'tipo': 'Requisito'}, {'codigo': 'SME0818', 'nome': 'Inferência Estatística', 'tipo': 'Requisito'}, {'codigo': 'SME0820', 'nome': 'Modelos de Regressão e Aprendizado Supervisionado I', 'tipo': 'Requisito'}, {'codigo': 'SME0822', 'nome': 'Análise Multivariada e Aprendizado Não Supervisionado', 'tipo': 'Requisito'}, {'codigo': 'SME0824', 'nome': 'Gestão da Qualidade', 'tipo': 'Requisito'}]}]
+  Turmas count: 1
+    Turma N/A: Obs='BECD 
+Matrícula deve ser realizada no JupiterWeb no período de requerimento/retificação.'
+      sab 08:10-09:50 ()
